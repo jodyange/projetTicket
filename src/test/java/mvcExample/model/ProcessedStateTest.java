@@ -15,4 +15,11 @@ public class ProcessedStateTest {
     void EtatProcessed(){
         assertEquals ("Processed", new ProcessedState().name());
     }
+
+    @Test
+    void archiverUnTicketTraiteLArchive (){
+        Ticket ticket = new Ticket(1,"test", new ProcessedState());
+        ticket.getState().archive(ticket);
+        assertEquals("Archived", ticket.getState().name());
+    }
 }

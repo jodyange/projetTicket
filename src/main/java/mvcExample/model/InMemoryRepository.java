@@ -1,6 +1,8 @@
 package mvcExample.model;
 
-import java.util.*;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Optional;
 
 /**
  * pour stocker les tickets dans une liste juste pendant l'execution

@@ -24,8 +24,8 @@ public class Main extends Application {
 
         // Aucune interaction MVC n'est encore programmee.
         new Model(new InMemoryRepository());
-        new Controller();
-        new View(stage);
+        View view = new View(stage);
+        new Controller(view);
         stage.show();
     }
 

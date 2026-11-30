@@ -3,7 +3,6 @@ package mvcExample.model;
 public class ProcessedState implements TicketState {
 
     // set archive
-
     @Override
     public void process(Ticket ticket) {
         throw new TicketException();

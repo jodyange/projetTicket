@@ -1,7 +1,5 @@
 package mvcExample.model;
 
-import java.util.UUID;
-
 public class Ticket {
 
     private int id;
@@ -34,12 +32,13 @@ public class Ticket {
     public void changeState ( TicketState state){
         this.state= state;
     }
+    public void archive(){
+
+        state.archive(this);
+    }
 
     public void process(){
 
         state.process(this);
     }
-    void setState(TicketState state) {
-    this.state = state;
-}
 }
